@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Cale · 18+ · Black Pearl Épiceries</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B1530">
+<!-- bp:tete -->
+<script>var t;try{t=localStorage.getItem("bp-theme")}catch(e){}document.documentElement.dataset.theme=t||"nuit"</script>
+<link rel="icon" type="image/png" sizes="48x48" href="assets/icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Black Pearl">
+<!-- /bp:tete -->
+<link rel="preload" href="assets/fonts/bagel-latin-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bricolage-latin-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css?v=20261205h">
+<link rel="stylesheet" href="assets/bp.css?v=20261205h">
+<link rel="stylesheet" href="assets/neon.css?v=20261205h">
+</head>
+<body data-page="catalogue" data-bg="planches">
+<div id="bp-top"></div>
+
+<main>
+  <section class="gate" id="gate">
+    <div class="box">
+      <img src="assets/icons/logo-coin.webp?v=20261205h" width="76" height="76" style="margin:0 auto;display:block" alt="" aria-hidden="true">
+      <span class="mono">La Cale · réservé aux majeurs</span>
+      <h1>As-tu 18 ans ou plus ?</h1>
+      <p>La vente d'alcool est interdite aux mineurs. Une pièce d'identité peut t'être demandée en boutique.</p>
+      <div class="row">
+        <button class="btn btn--gold" type="button" id="oui">Oui, entrer</button>
+        <a class="btn" href="catalogue.html">Non, retour</a>
+      </div>
+      <p style="font-size:12px;color:var(--ink-2)">L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>
+    </div>
+  </section>
+
+  <div id="cale" hidden>
+    <section class="phead phead--ink">
+      <div class="wrap phead-grid">
+        <div class="phead-txt">
+          <span class="mono"><a href="catalogue.html" style="color:inherit">Les rayons</a> / La Cale</span>
+          <span class="mono" style="font-size:14px;color:var(--gold)">Frigo · +18</span>
+          <h1>La Cale</h1>
+          <p>Bières, cocktails et spiritueux. En boutique uniquement.</p>
+        </div>
+        <div class="vid phead-vid">
+          <video autoplay muted loop playsinline preload="metadata" poster="videos/la-cale.jpg"><source src="videos/la-cale-m.mp4" type="video/mp4" media="(max-width: 700px)"><source src="videos/la-cale.mp4" type="video/mp4"></video>
+          <div class="ph"><span class="tag">Vidéo · ralenti Osmo</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap cat">
+      <section class="cale-frais">
+        <figure class="cale-photo">
+          <img src="images/produits/la-cale-mur.webp" alt="Le mur de spiritueux de La Cale, avec le chapeau de paille" loading="lazy">
+          <figcaption><span class="mono">Frigo +18</span><b>Servi frais, jour et nuit</b></figcaption>
+        </figure>
+        </section>
+      <div class="sec-head" style="margin-top:28px"><span class="mono">Un aperçu de la cale</span><h2 style="font-size:clamp(30px,4vw,44px)">Dans les étagères</h2></div>
+      <section class="trend" id="cale-trend" aria-label="Tendances de la cale" hidden></section>
+      <div class="grid pgrid" id="cale-grid"></div>
+      <div class="more" style="margin-top:18px"><b>Et bien plus sur place</b><span>Vins à petit prix, champagnes, rhums agricoles, whiskies, cognacs, vodkas, et des mignonnettes de presque tout (Absolut, Jack Daniel's, Courcel, Gibson's…). Prix affichés en boutique.</span></div>
+      <p class="legal" style="color:var(--ink);opacity:1">L'abus d'alcool est dangereux pour la santé, à consommer avec modération. Vente interdite aux mineurs de moins de 18 ans.</p>
+    </section>
+  </div>
+</main>
+
+<div id="bp-foot"></div>
+<script src="assets/bp.js?v=20261205h"></script>
+<script src="assets/catalogue.js?v=20261205h"></script>
+<script>
+(function () {
+  var cale = (window.BP_CATALOGUE || []).filter(function (r) { return r.id === 'cale'; })[0];
+  var g = document.getElementById('cale-grid');
+  if (!cale || !g || !cale.produits.length) { if (g) g.style.display = 'none'; return; }
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var TOP = ['cale-rude-boy.webp', 'wm-moet-imperial.webp', 'cale-mumm.webp', 'off-hennessy.webp', 'off-jd-no7.webp', 'off-grey-goose.webp'];
+  var picks = TOP.map(function (img) { return cale.produits.filter(function (p) { return p.img === img; })[0]; }).filter(Boolean);
+  var tr = document.getElementById('cale-trend');
+  if (tr && picks.length) {
+    tr.innerHTML = '<div class="trend-h"><span class="trend-fire" aria-hidden="true"></span><b>Tendances du moment</b><span class="mono">Les best-sellers de la cale</span></div><div class="trend-row">' +
+      picks.map(function (p, k) { return '<div class="trend-card" style="--k:' + k + '"><span class="trend-rank">' + (k + 1) + '</span><img src="images/produits/' + esc(p.img) + '" alt=""><span class="trend-name">' + esc(p.nom) + (p.detail ? '<small>' + esc(p.detail) + '</small>' : '') + '</span></div>'; }).join('') + '</div>';
+    tr.hidden = false;
+  }
+  var prods = cale.produits.slice().sort(function (a, b) { return (b.best ? 1 : 0) - (a.best ? 1 : 0); });
+  g.innerHTML = prods.map(function (p) {
+    return '<article class="card prod"><div class="top-img">' + (p.best ? '<span class="badges-p"><i class="bdg bdg--best">Best-seller</i></span>' : '') + '<img src="images/produits/' + esc(p.img) + '?v=20261205h" alt="' + esc(p.nom + ' ' + p.detail) + '" loading="lazy"></div>' +
+      '<div class="body"><b>' + esc(p.nom) + (p.detail ? ' <span class="v">' + esc(p.detail) + '</span>' : '') + '</b></div></article>';
+  }).join('');
+  if (window.BP_reveal) window.BP_reveal(g.parentNode);
+})();
+</script>
+<script>
+(function () {
+  function open() { document.getElementById('gate').hidden = true; document.getElementById('cale').hidden = false; }
+  try { if (sessionStorage.getItem('bp-majeur') === '1') open(); } catch (e) {}
+  document.getElementById('oui').addEventListener('click', function () {
+    try { sessionStorage.setItem('bp-majeur', '1'); } catch (e) {}
+    open();
+  });
+})();
+</script>
+</body>
+</html>

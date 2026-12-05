@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Takis, Buldak, Fanta du Japon… le rayon Black Pearl</title>
+<meta name="description" content="Takis, Buldak, Pringles introuvables, Fanta myrtille, canettes Dragon Ball : tout ce qu&#x27;on a en rayon à Villetaneuse, dispo à n&#x27;importe quelle heure.">
+<meta name="theme-color" content="#1B1530">
+<!-- bp:tete -->
+<script>var t;try{t=localStorage.getItem("bp-theme")}catch(e){}document.documentElement.dataset.theme=t||"nuit"</script>
+<link rel="icon" type="image/png" sizes="48x48" href="assets/icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Black Pearl">
+<link rel="canonical" href="https://blackpearlepicerie.com/catalogue.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="geo.region" content="FR-93">
+<meta name="geo.placename" content="Villetaneuse">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Black Pearl Épiceries">
+<meta property="og:title" content="Takis, Buldak, Fanta du Japon… le rayon Black Pearl">
+<meta property="og:description" content="Takis, Buldak, Pringles introuvables, Fanta myrtille, canettes Dragon Ball : tout ce qu&#x27;on a en rayon à Villetaneuse, dispo à n&#x27;importe quelle heure.">
+<meta property="og:url" content="https://blackpearlepicerie.com/catalogue.html">
+<meta property="og:image" content="https://blackpearlepicerie.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://blackpearlepicerie.com/"}, {"@type": "ListItem", "position": 2, "name": "Le catalogue", "item": "https://blackpearlepicerie.com/catalogue.html"}]}]}</script>
+<!-- /bp:tete -->
+<link rel="preload" href="assets/fonts/bagel-latin-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bricolage-latin-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css?v=20261205h">
+<link rel="stylesheet" href="assets/bp.css?v=20261205h">
+<link rel="stylesheet" href="assets/neon.css?v=20261205h">
+</head>
+<body data-page="catalogue" data-bg="vagues">
+<div id="bp-top"></div>
+
+<main>
+  <section class="phead phead2" id="phead">
+    <span class="ph2-ghost" id="r-ghost" aria-hidden="true"></span>
+    <div class="wrap phead-grid">
+      <div class="phead-txt">
+        <span class="mono ph2-crumb"><a href="index.html">Accueil</a> / Les rayons</span>
+        <span class="ph2-sticker" id="r-slogan"></span>
+        <h1 id="r-titre">Snacks</h1>
+        <ul class="ph2-tags" id="r-accroche"></ul>
+        <div class="ph2-stats">
+          <span><b id="r-count">–</b>sur le site</span>
+          <span><b>300+</b>en boutique</span>
+          <span><b>24/7</b>ouvert</span>
+        </div>
+      </div>
+      <div class="ph2-visual">
+        <div class="vid phead-vid" id="r-video"></div>
+        <div class="ph2-packs" id="r-packs" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="tabs" aria-label="Rayons"><div class="wrap" id="tabs"></div></nav>
+
+  <section class="wrap cat">
+    <div class="toolbar">
+      <input id="q" type="hidden" value="">
+      <div class="filters" id="filters" role="group" aria-label="Filtrer"></div>
+      <span class="count mono" id="count" aria-live="polite"></span>
+    </div>
+    <section class="trend" id="trend" aria-label="Tendances du rayon"></section>
+    <div class="grid pgrid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Rien trouvé ici. Demande au comptoir : si ça existe, on l'a sûrement en boutique.</p>
+    <div class="more" id="more"></div>
+
+    <div class="cta-deliv">
+      <div>
+        <h2>Le vrai trésor est sur place</h2>
+        <p>Le site n'en montre qu'une partie. Passe au 8 rue Maurice Paillard à Villetaneuse, jour et nuit. Et suis les nouveaux arrivages en vidéo sur TikTok et Instagram.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a class="btn btn--gold" href="villetaneuse.html">La boutique</a>
+        <a class="btn" href="https://www.tiktok.com/@blackpearlepicerie" target="_blank" rel="noopener">TikTok</a>
+        <a class="btn" href="https://www.instagram.com/blackpearlepicerie/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="bp-foot"></div>
+<script src="assets/bp.js?v=20261205h"></script>
+<script src="assets/catalogue.js?v=20261205h"></script>
+<script>
+(function () {
+  var C = window.BP_CATALOGUE;
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  $('tabs').innerHTML = C.map(function (r) {
+    return '<a href="' + (r.majeur ? 'la-cale.html' : '#' + r.id) + '" data-id="' + r.id + '">' + esc(r.nom) + (r.majeur ? ' <small>18+</small>' : '') + '</a>';
+  }).join('');
+
+  function media(r) {
+    if (r.video) {
+      return '<video autoplay muted loop playsinline preload="metadata" poster="' + r.video + '.jpg"><source src="' + r.video + '-m.mp4" type="video/mp4" media="(max-width: 700px)"><source src="' + r.video + '.mp4" type="video/mp4"></video>' +
+        '<div class="ph"><span class="tag">Vidéo · ralenti Osmo</span></div>';
+    }
+    // Pas de vidéo pour ce rayon : mosaïque de produits en autocollants
+    var pics = r.produits.filter(function (p) { return p.img; }).slice(0, 6);
+    return '<div class="mosaic mosaic--' + r.couleur + '">' + pics.map(function (p, i) {
+      return '<span style="--i:' + i + '"><img src="images/produits/' + esc(p.img) + '?v=20261205h" alt=""></span>';
+    }).join('') + '</div>';
+  }
+
+  // Badges déduits du produit (pas besoin de les saisir à la main)
+  var BADGES = [
+    ['best', 'Best-seller', function (p) { return !!p.best; }],
+    ['nouveau', 'Nouveau', function (p) { return /^rush-/.test(p.img || '') || p.nouveau; }],
+    ['import', 'Import', function (p) { return /import|japon|chine|corée|coree|\busa\b|\buk\b|\binde\b|thaï|kimura|王/i.test(p.detail + ' ' + p.nom); }],
+    ['collector', 'Collector', function (p) { return /collector|pokémon|pikachu|dragon ball/i.test(p.detail + ' ' + p.nom); }],
+    ['epice', 'Épicé', function (p) { return /hot|fuego|buldak|spicy|piment/i.test(p.detail + ' ' + p.nom); }]
+  ];
+  function badges(p) { return BADGES.filter(function (b) { return b[2](p); }); }
+  // Tous les produits (hors La Cale) avec leur rayon, pour la recherche
+  var ALL = [];
+  C.forEach(function (r) { if (!r.majeur) r.produits.forEach(function (p) { ALL.push({ p: p, r: r }); }); });
+  ALL.forEach(function (x, i) { x.i = i; });
+  function norm(t) { return String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+
+  var current, filtre = 'tout';
+
+  function card(x, showRayon) {
+    var p = x.p, b = badges(p);
+    var name = esc(p.nom) + (p.detail ? ' <span class="v">' + esc(p.detail) + '</span>' : '');
+    return '<article class="card prod" tabindex="0" role="button" data-i="' + x.i + '" aria-label="' + esc(p.nom + ' ' + p.detail) + ', voir en grand">' +
+      '<div class="top-img">' +
+      (b.length ? '<span class="badges-p">' + b.map(function (k) { return '<i class="bdg bdg--' + k[0] + '">' + k[1] + '</i>'; }).join('') + '</span>' : '') +
+      (p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261205h" alt="" loading="lazy">' : '<span>' + esc(p.nom) + '</span>') +
+      '</div><div class="body"><b>' + name + '</b>' + (showRayon ? '<span class="rayon-tag">' + esc(x.r.nom) + '</span>' : '') + '</div></article>';
+  }
+
+  function renderFilters() {
+    var list = [['tout', 'Tout']].concat(BADGES.map(function (b) { return [b[0], b[1]]; }));
+    $('filters').innerHTML = list.map(function (f) {
+      return '<button type="button" data-f="' + f[0] + '" aria-pressed="' + (f[0] === filtre) + '">' + f[1] + '</button>';
+    }).join('');
+  }
+
+  function renderGrid() {
+    var q = norm($('q').value.trim());
+    var pool = q ? ALL : ALL.filter(function (x) { return x.r === current; });
+    var list = pool.filter(function (x) {
+      if (q && norm(x.p.nom + ' ' + x.p.detail + ' ' + x.r.nom).indexOf(q) === -1) return false;
+      if (filtre !== 'tout' && !badges(x.p).some(function (b) { return b[0] === filtre; })) return false;
+      return true;
+    });
+    $('grid').innerHTML = list.map(function (x) { return card(x, !!q); }).join('');
+    $('empty').hidden = list.length > 0;
+    $('count').textContent = list.length + ' produit' + (list.length > 1 ? 's' : '') + (q ? ' · tous rayons' : '');
+    $('more').style.display = q ? 'none' : '';
+    if (window.BP_reveal) window.BP_reveal($('grid').parentNode);
+  }
+
+  // Fiche produit en grand
+  var dlg = document.createElement('dialog');
+  dlg.className = 'zoom';
+  dlg.innerHTML = '<button class="zoom-x" type="button" aria-label="Fermer">×</button><div class="zoom-img"></div><div class="zoom-txt"></div>';
+  document.body.appendChild(dlg);
+  function openZoom(x) {
+    var p = x.p, b = badges(p);
+    dlg.querySelector('.zoom-img').innerHTML = p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261205h" alt="' + esc(p.nom + ' ' + p.detail) + '">' : '';
+    dlg.querySelector('.zoom-txt').innerHTML =
+      '<span class="mono">Rayon ' + esc(x.r.nom) + '</span><h2>' + esc(p.nom) + '</h2>' + (p.detail ? '<p class="v">' + esc(p.detail) + '</p>' : '') +
+      (b.length ? '<div class="badges-p static">' + b.map(function (k) { return '<i class="bdg bdg--' + k[0] + '">' + k[1] + '</i>'; }).join('') + '</div>' : '') +
+      '<p>Dispo en boutique à Villetaneuse, 24h/24. Le stock tourne vite : appelle pour vérifier avant de passer.</p>' +
+      '<div class="zoom-ctas"><a class="btn btn--gold" href="tel:+33773360702">Appeler · 07 73 36 07 02</a><a class="btn" href="villetaneuse.html">La boutique</a></div>';
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.closest('.zoom-x')) dlg.close(); });
+  $('trend').addEventListener('click', function (e) { var c = e.target.closest('.trend-card'); if (c) openZoom(ALL[+c.dataset.i]); });
+  $('grid').addEventListener('click', function (e) {
+    var c = e.target.closest('.prod'); if (c) openZoom(ALL[+c.dataset.i]);
+  });
+  $('grid').addEventListener('keydown', function (e) {
+    var c = e.target.closest('.prod'); if (c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openZoom(ALL[+c.dataset.i]); }
+  });
+  $('filters').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    filtre = b.dataset.f; renderFilters(); renderGrid();
+  });
+  var t;
+  $('q').addEventListener('input', function () { clearTimeout(t); t = setTimeout(renderGrid, 120); });
+
+  function show(id) {
+    var r = C.filter(function (x) { return x.id === id && !x.majeur; })[0] || C[0];
+    document.title = r.nom + ' · Le catalogue · Black Pearl Épiceries';
+    $('phead').className = 'phead phead2 phead--' + r.couleur;
+    $('r-ghost').textContent = r.nom;
+    $('r-count').textContent = r.produits.length;
+    $('r-titre').textContent = r.nom;
+    $('r-slogan').textContent = r.slogan;
+    $('r-accroche').innerHTML = r.accroche.split(' · ').map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+    var pk = (r.tendances && r.tendances.length ? r.tendances : r.produits.filter(function (p) { return p.img; }).map(function (p) { return p.img; })).slice(0, 3);
+    $('r-packs').innerHTML = pk.map(function (img, k) { return '<img src="images/produits/' + esc(img) + '?v=20261205h" alt="" style="--k:' + k + '">'; }).join('');
+    var v = $('r-video');
+    v.className = 'vid phead-vid'; delete v.dataset.watched;
+    v.innerHTML = media(r);
+    window.BP_watchVideos(v.parentNode);
+    $('tabs').querySelectorAll('a').forEach(function (a) {
+      if (a.dataset.id === r.id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    current = r; filtre = 'tout'; $('q').value = '';
+    renderFilters(); renderGrid();
+    var cur = $('tabs').querySelector('[aria-current]'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    var tr = $('trend'), picks = (r.tendances || []).map(function (img) { return ALL.filter(function (x) { return x.r === r && x.p.img === img; })[0]; }).filter(Boolean);
+    tr.hidden = !picks.length;
+    tr.innerHTML = picks.length ? '<div class="trend-h"><span class="trend-fire" aria-hidden="true"></span><b>Tendances du moment</b><span class="mono">Ce qui part le plus vite · ' + esc(r.nom) + '</span></div><div class="trend-row">' +
+      picks.map(function (x, k) { return '<button type="button" class="trend-card" data-i="' + x.i + '" style="--k:' + k + '"><span class="trend-rank">' + (k + 1) + '</span><img src="images/produits/' + esc(x.p.img) + '" alt=""><span class="trend-name">' + esc(x.p.nom) + (x.p.detail ? '<small>' + esc(x.p.detail) + '</small>' : '') + '</span></button>'; }).join('') + '</div>' : '';
+    $('more').innerHTML = r.plus ? '<b>La suite en boutique</b><span>' + esc(r.plus) + '</span>' : '';
+  }
+
+  window.addEventListener('hashchange', function () { show(location.hash.slice(1)); window.scrollTo({ top: 0 }); });
+  show(location.hash.slice(1) || 'snacks');
+})();
+</script>
+</body>
+</html>

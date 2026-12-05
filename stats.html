@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le journal de bord · Black Pearl</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1B1530">
+<!-- bp:tete -->
+<script>var t;try{t=localStorage.getItem("bp-theme")}catch(e){}document.documentElement.dataset.theme=t||"nuit"</script>
+<link rel="icon" type="image/png" sizes="48x48" href="assets/icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Black Pearl">
+<!-- /bp:tete -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="stylesheet" href="assets/fonts.css?v=20261205h">
+<link rel="stylesheet" href="assets/bp.css?v=20261205h">
+<link rel="stylesheet" href="assets/neon.css?v=20261205h">
+<link rel="stylesheet" href="assets/stats.css?v=20261205h">
+</head>
+<body data-page="stats" data-bg="carte">
+<main>
+  <section class="phead phead--gold">
+    <div class="wrap" style="display:grid;gap:12px">
+      <span class="mono">Privé · réservé à l'équipage</span>
+      <h1>Le journal de bord</h1>
+      <p style="font-weight:600">Combien de moussaillons sont montés à bord du site. Sans cookie, sans adresse IP : on compte, on ne piste personne.</p>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <form id="st-form" class="card st-form" autocomplete="off">
+        <label for="st-cle"><b>Mot de passe du journal</b></label>
+        <div class="st-row"><input id="st-cle" type="password" required><button class="btn btn--gold" type="submit">Ouvrir</button></div>
+        <p id="st-err" class="st-err" hidden>Mot de passe incorrect.</p>
+      </form>
+      <div id="st-data" hidden>
+        <div class="st-kpis">
+          <div class="card st-kpi"><span class="mono">Aujourd'hui</span><b id="k-jour">0</b><small>visites</small></div>
+          <div class="card st-kpi"><span class="mono">7 derniers jours</span><b id="k-7">0</b><small>visites</small></div>
+          <div class="card st-kpi"><span class="mono">30 derniers jours</span><b id="k-30">0</b><small>visites</small></div>
+          <div class="card st-kpi"><span class="mono">Depuis le début</span><b id="k-tot">0</b><small id="k-depuis">visites</small></div>
+        </div>
+        <div class="card st-bloc"><h2>Visites par jour · 30 jours</h2><div id="st-barres" class="st-barres"></div></div>
+        <div class="card st-bloc"><h2>Pages les plus vues</h2><ol id="st-pages" class="st-pages"></ol></div>
+        <p class="mono st-note">Une visite = une personne qui arrive sur le site (même si elle voit plusieurs pages). Les robots sont ignorés.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/stats.js?v=20261205h"></script>
+</body>
+</html>
