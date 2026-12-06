@@ -24,7 +24,7 @@
   }
   var LIB = { off: 'Open Food Facts', wiki: 'Wikimedia Commons', marque: 'Visuel officiel de la marque' };
 
-  fetch('assets/credits-images.json?v=20261205h').then(function (r) { return r.json(); }).then(function (d) {
+  fetch('assets/credits-images.json?v=20261206a').then(function (r) { return r.json(); }).then(function (d) {
     var have = {}; d.forEach(function (e) { have[e.img] = 1; });
     var items = d.filter(function (e) { return !have['3d-' + e.img]; }).map(function (e) {
       var g = genre(e), lien = e.page || (/^https?:/.test(e.source || '') ? e.source : (e.code ? 'https://world.openfoodfacts.org/product/' + e.code : ''));

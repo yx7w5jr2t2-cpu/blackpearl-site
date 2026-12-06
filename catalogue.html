@@ -31,9 +31,9 @@
 <!-- /bp:tete -->
 <link rel="preload" href="assets/fonts/bagel-latin-1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bricolage-latin-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css?v=20261205h">
-<link rel="stylesheet" href="assets/bp.css?v=20261205h">
-<link rel="stylesheet" href="assets/neon.css?v=20261205h">
+<link rel="stylesheet" href="assets/fonts.css?v=20261206a">
+<link rel="stylesheet" href="assets/bp.css?v=20261206a">
+<link rel="stylesheet" href="assets/neon.css?v=20261206a">
 </head>
 <body data-page="catalogue" data-bg="vagues">
 <div id="bp-top"></div>
@@ -88,8 +88,8 @@
 </main>
 
 <div id="bp-foot"></div>
-<script src="assets/bp.js?v=20261205h"></script>
-<script src="assets/catalogue.js?v=20261205h"></script>
+<script src="assets/bp.js?v=20261206a"></script>
+<script src="assets/catalogue.js?v=20261206a"></script>
 <script>
 (function () {
   var C = window.BP_CATALOGUE;
@@ -108,7 +108,7 @@
     // Pas de vidéo pour ce rayon : mosaïque de produits en autocollants
     var pics = r.produits.filter(function (p) { return p.img; }).slice(0, 6);
     return '<div class="mosaic mosaic--' + r.couleur + '">' + pics.map(function (p, i) {
-      return '<span style="--i:' + i + '"><img src="images/produits/' + esc(p.img) + '?v=20261205h" alt=""></span>';
+      return '<span style="--i:' + i + '"><img src="images/produits/' + esc(p.img) + '?v=20261206a" alt=""></span>';
     }).join('') + '</div>';
   }
 
@@ -135,7 +135,7 @@
     return '<article class="card prod" tabindex="0" role="button" data-i="' + x.i + '" aria-label="' + esc(p.nom + ' ' + p.detail) + ', voir en grand">' +
       '<div class="top-img">' +
       (b.length ? '<span class="badges-p">' + b.map(function (k) { return '<i class="bdg bdg--' + k[0] + '">' + k[1] + '</i>'; }).join('') + '</span>' : '') +
-      (p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261205h" alt="" loading="lazy">' : '<span>' + esc(p.nom) + '</span>') +
+      (p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261206a" alt="" loading="lazy">' : '<span>' + esc(p.nom) + '</span>') +
       '</div><div class="body"><b>' + name + '</b>' + (showRayon ? '<span class="rayon-tag">' + esc(x.r.nom) + '</span>' : '') + '</div></article>';
   }
 
@@ -168,7 +168,7 @@
   document.body.appendChild(dlg);
   function openZoom(x) {
     var p = x.p, b = badges(p);
-    dlg.querySelector('.zoom-img').innerHTML = p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261205h" alt="' + esc(p.nom + ' ' + p.detail) + '">' : '';
+    dlg.querySelector('.zoom-img').innerHTML = p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261206a" alt="' + esc(p.nom + ' ' + p.detail) + '">' : '';
     dlg.querySelector('.zoom-txt').innerHTML =
       '<span class="mono">Rayon ' + esc(x.r.nom) + '</span><h2>' + esc(p.nom) + '</h2>' + (p.detail ? '<p class="v">' + esc(p.detail) + '</p>' : '') +
       (b.length ? '<div class="badges-p static">' + b.map(function (k) { return '<i class="bdg bdg--' + k[0] + '">' + k[1] + '</i>'; }).join('') + '</div>' : '') +
@@ -201,7 +201,7 @@
     $('r-slogan').textContent = r.slogan;
     $('r-accroche').innerHTML = r.accroche.split(' · ').map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
     var pk = (r.tendances && r.tendances.length ? r.tendances : r.produits.filter(function (p) { return p.img; }).map(function (p) { return p.img; })).slice(0, 3);
-    $('r-packs').innerHTML = pk.map(function (img, k) { return '<img src="images/produits/' + esc(img) + '?v=20261205h" alt="" style="--k:' + k + '">'; }).join('');
+    $('r-packs').innerHTML = pk.map(function (img, k) { return '<img src="images/produits/' + esc(img) + '?v=20261206a" alt="" style="--k:' + k + '">'; }).join('');
     var v = $('r-video');
     v.className = 'vid phead-vid'; delete v.dataset.watched;
     v.innerHTML = media(r);

@@ -45,8 +45,10 @@
     }).then(function (s) {
       try { sessionStorage.setItem('bp-stats', cle); } catch (e) {}
       afficher(s);
-    }).catch(function () {
-      try { sessionStorage.removeItem('bp-stats'); } catch (e) {}
+    }).catch(function (e) {
+      try { sessionStorage.removeItem('bp-stats'); } catch (x) {}
+      var mauvais = e && (e.message === '401' || e.message === '403');
+      err.textContent = mauvais ? 'Mot de passe incorrect.' : 'Le suivi des visites est en pause (changement d'hébergeur). Il revient bientôt.';
       err.hidden = false; form.hidden = false;
     });
   }
