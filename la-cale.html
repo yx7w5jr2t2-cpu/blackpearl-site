@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-++xTdjgeCJytG5f+swyx/Z58ZP0QfbJnkfO1ia5XOys=' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-VY0LoDcTLl6F22etmCMi5SQ57SBIGNEsSbb9LYDz9TQ=' 'sha256-fBJy4W6n9n9qg9UHFutr5sOydBh90tAcvjhNQs+Tr90=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-pIx2BEK2u2c3Uxudxe+69rxp4PQ9+il/9baSeK28Pdw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>La Cale · 18+ · Black Pearl Épiceries</title>
 <meta name="robots" content="noindex">
@@ -16,9 +17,9 @@
 <!-- /bp:tete -->
 <link rel="preload" href="assets/fonts/bagel-latin-1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bricolage-latin-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css?v=20261206a">
-<link rel="stylesheet" href="assets/bp.css?v=20261206a">
-<link rel="stylesheet" href="assets/neon.css?v=20261206a">
+<link rel="stylesheet" href="assets/fonts.css?v=20261208a">
+<link rel="stylesheet" href="assets/bp.css?v=20261208a">
+<link rel="stylesheet" href="assets/neon.css?v=20261208a">
 </head>
 <body data-page="catalogue" data-bg="planches">
 <div id="bp-top"></div>
@@ -26,7 +27,7 @@
 <main>
   <section class="gate" id="gate">
     <div class="box">
-      <img src="assets/icons/logo-coin.webp?v=20261206a" width="76" height="76" style="margin:0 auto;display:block" alt="" aria-hidden="true">
+      <img src="assets/icons/logo-coin.webp?v=20261208a" width="76" height="76" style="margin:0 auto;display:block" alt="" aria-hidden="true">
       <span class="mono">La Cale · réservé aux majeurs</span>
       <h1>As-tu 18 ans ou plus ?</h1>
       <p>La vente d'alcool est interdite aux mineurs. Une pièce d'identité peut t'être demandée en boutique.</p>
@@ -70,8 +71,8 @@
 </main>
 
 <div id="bp-foot"></div>
-<script src="assets/bp.js?v=20261206a"></script>
-<script src="assets/catalogue.js?v=20261206a"></script>
+<script src="assets/bp.js?v=20261208a"></script>
+<script src="assets/catalogue.js?v=20261208a"></script>
 <script>
 (function () {
   var cale = (window.BP_CATALOGUE || []).filter(function (r) { return r.id === 'cale'; })[0];
@@ -88,7 +89,7 @@
   }
   var prods = cale.produits.slice().sort(function (a, b) { return (b.best ? 1 : 0) - (a.best ? 1 : 0); });
   g.innerHTML = prods.map(function (p) {
-    return '<article class="card prod"><div class="top-img">' + (p.best ? '<span class="badges-p"><i class="bdg bdg--best">Best-seller</i></span>' : '') + '<img src="images/produits/' + esc(p.img) + '?v=20261206a" alt="' + esc(p.nom + ' ' + p.detail) + '" loading="lazy"></div>' +
+    return '<article class="card prod"><div class="top-img">' + (p.best ? '<span class="badges-p"><i class="bdg bdg--best">Best-seller</i></span>' : '') + '<img src="images/produits/' + esc(p.img) + '?v=20261208a" alt="' + esc(p.nom + ' ' + p.detail) + '" loading="lazy"></div>' +
       '<div class="body"><b>' + esc(p.nom) + (p.detail ? ' <span class="v">' + esc(p.detail) + '</span>' : '') + '</b></div></article>';
   }).join('');
   if (window.BP_reveal) window.BP_reveal(g.parentNode);

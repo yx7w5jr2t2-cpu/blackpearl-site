@@ -35,7 +35,7 @@
   if (top) {
     top.outerHTML = SPRITE +
       '<header class="top"><div class="wrap">' +
-      '<a class="brand" href="index.html" aria-label="Black Pearl Épiceries, accueil"><img src="assets/icons/logo-coin.webp?v=20261206a" alt="" aria-hidden="true" width="42" height="42"><b>BLACK <span>PEARL</span></b></a>' +
+      '<a class="brand" href="index.html" aria-label="Black Pearl Épiceries, accueil"><img src="assets/icons/logo-coin.webp?v=20261208a" alt="" aria-hidden="true" width="42" height="42"><b>BLACK <span>PEARL</span></b></a>' +
       '<nav class="nav" aria-label="Menu principal">' + navLinks() + '</nav>' +
       '<button class="theme-btn" type="button" aria-label="Passer en mode nuit">' +
       '<svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>' +
@@ -67,7 +67,7 @@
   if (foot) {
     foot.outerHTML =
       '<footer class="foot"><div class="wrap"><div class="grid">' +
-      '<div><a class="brand" href="index.html" style="margin-bottom:12px"><img src="assets/icons/logo-coin.webp?v=20261206a" alt="" aria-hidden="true" width="42" height="42"><b>BLACK <span>PEARL</span></b></a>' +
+      '<div><a class="brand" href="index.html" style="margin-bottom:12px"><img src="assets/icons/logo-coin.webp?v=20261208a" alt="" aria-hidden="true" width="42" height="42"><b>BLACK <span>PEARL</span></b></a>' +
       '<p>Épiceries de quartier ouvertes jour et nuit. Snacks US, boissons exotiques, canettes collector, arrivages chaque semaine.</p>' +
       '<div style="display:flex;gap:8px;margin-top:12px"><a class="btn btn--gold" href="' + TT + '" target="_blank" rel="noopener">TikTok</a><a class="btn" href="' + IG + '" target="_blank" rel="noopener">Instagram</a></div></div>' +
       '<div><h4>Villetaneuse</h4><ul><li>8 rue Maurice Paillard</li><li>93430 Villetaneuse</li><li><a href="' + TEL_URL + '">' + TEL + '</a></li><li>24h/24 · 7j/7</li></ul></div>' +
