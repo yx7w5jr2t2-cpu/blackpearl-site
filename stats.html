@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-++xTdjgeCJytG5f+swyx/Z58ZP0QfbJnkfO1ia5XOys=' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-VY0LoDcTLl6F22etmCMi5SQ57SBIGNEsSbb9LYDz9TQ=' 'sha256-fBJy4W6n9n9qg9UHFutr5sOydBh90tAcvjhNQs+Tr90=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-pIx2BEK2u2c3Uxudxe+69rxp4PQ9+il/9baSeK28Pdw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
+<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-AxSlaL3x87WnNClH0EMHjoV0mm9F7sHiRxK7cU3mRmw=' 'sha256-K7h8YeXgLoP7i7N0yfILfWkUaurSgnC2y28ipcxxz14=' 'sha256-OoVTGNGV+cJQeS05eTMluJnh2O5drxe14Qp3VmiXgds=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-waJfIdAcjkBuEC0C5q8aCdedO5LgQZwIJruzXzpZAY0='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://blackpearlepicerie.goatcounter.com/count; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Le journal de bord · Black Pearl</title>
 <meta name="robots" content="noindex,nofollow">
@@ -16,10 +16,10 @@
 <meta name="apple-mobile-web-app-title" content="Black Pearl">
 <!-- /bp:tete -->
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261208a">
-<link rel="stylesheet" href="assets/bp.css?v=20261208a">
-<link rel="stylesheet" href="assets/neon.css?v=20261208a">
-<link rel="stylesheet" href="assets/stats.css?v=20261208a">
+<link rel="stylesheet" href="assets/fonts.css?v=20261208b">
+<link rel="stylesheet" href="assets/bp.css?v=20261208b">
+<link rel="stylesheet" href="assets/neon.css?v=20261208b">
+<link rel="stylesheet" href="assets/stats.css?v=20261208b">
 </head>
 <body data-page="stats" data-bg="carte">
 <main>
@@ -32,25 +32,14 @@
   </section>
   <section class="sec">
     <div class="wrap">
-      <form id="st-form" class="card st-form" autocomplete="off">
-        <label for="st-cle"><b>Mot de passe du journal</b></label>
-        <div class="st-row"><input id="st-cle" type="password" required><button class="btn btn--gold" type="submit">Ouvrir</button></div>
-        <p id="st-err" class="st-err" hidden>Mot de passe incorrect.</p>
-      </form>
-      <div id="st-data" hidden>
-        <div class="st-kpis">
-          <div class="card st-kpi"><span class="mono">Aujourd'hui</span><b id="k-jour">0</b><small>visites</small></div>
-          <div class="card st-kpi"><span class="mono">7 derniers jours</span><b id="k-7">0</b><small>visites</small></div>
-          <div class="card st-kpi"><span class="mono">30 derniers jours</span><b id="k-30">0</b><small>visites</small></div>
-          <div class="card st-kpi"><span class="mono">Depuis le début</span><b id="k-tot">0</b><small id="k-depuis">visites</small></div>
-        </div>
-        <div class="card st-bloc"><h2>Visites par jour · 30 jours</h2><div id="st-barres" class="st-barres"></div></div>
-        <div class="card st-bloc"><h2>Pages les plus vues</h2><ol id="st-pages" class="st-pages"></ol></div>
-        <p class="mono st-note">Une visite = une personne qui arrive sur le site (même si elle voit plusieurs pages). Les robots sont ignorés.</p>
+      <div class="card st-form">
+        <p><b>Les chiffres sont sur GoatCounter</b> : visites par jour, pages les plus vues, et d'où viennent les gens.</p>
+        <a class="btn btn--gold" href="https://blackpearlepicerie.goatcounter.com/">Ouvrir les chiffres</a>
+        <p class="mono st-note">Cet appareil n'est plus compté dans les visites.</p>
       </div>
     </div>
   </section>
 </main>
-<script src="assets/stats.js?v=20261208a"></script>
+<script src="assets/stats.js?v=20261208b"></script>
 </body>
 </html>

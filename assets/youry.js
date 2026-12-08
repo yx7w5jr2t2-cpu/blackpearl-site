@@ -198,7 +198,7 @@
       if (!r.ok) throw new Error(r.status);
       return r.json();
     }).then(function (s) { $('err').hidden = true; afficher(s); }).catch(function (e) {
-      erreur(e.message === 'cle' ? 'Ce lien n\'est plus valide. Redemande le lien à Cédric.' : 'Impossible de charger les chiffres pour l\'instant. Réessaie dans un moment.');
+      erreur(e.message === 'cle' ? 'Ce lien n\'est plus valide. Redemande le lien à Cédric.' : 'Le tableau de bord est en pause depuis le changement d\'hébergeur du site.');
     });
   }
   function erreur(t) { $('err').textContent = t; $('err').hidden = false; $('maj').textContent = 'Hors ligne'; $('rel').classList.remove('tourne'); }

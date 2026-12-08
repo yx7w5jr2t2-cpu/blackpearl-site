@@ -35,7 +35,7 @@
   if (top) {
     top.outerHTML = SPRITE +
       '<header class="top"><div class="wrap">' +
-      '<a class="brand" href="index.html" aria-label="Black Pearl Épiceries, accueil"><img src="assets/icons/logo-coin.webp?v=20261208a" alt="" aria-hidden="true" width="42" height="42"><b>BLACK <span>PEARL</span></b></a>' +
+      '<a class="brand" href="index.html" aria-label="Black Pearl Épiceries, accueil"><img src="assets/icons/logo-coin.webp?v=20261208b" alt="" aria-hidden="true" width="42" height="42"><b>BLACK <span>PEARL</span></b></a>' +
       '<nav class="nav" aria-label="Menu principal">' + navLinks() + '</nav>' +
       '<button class="theme-btn" type="button" aria-label="Passer en mode nuit">' +
       '<svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>' +
@@ -67,7 +67,7 @@
   if (foot) {
     foot.outerHTML =
       '<footer class="foot"><div class="wrap"><div class="grid">' +
-      '<div><a class="brand" href="index.html" style="margin-bottom:12px"><img src="assets/icons/logo-coin.webp?v=20261208a" alt="" aria-hidden="true" width="42" height="42"><b>BLACK <span>PEARL</span></b></a>' +
+      '<div><a class="brand" href="index.html" style="margin-bottom:12px"><img src="assets/icons/logo-coin.webp?v=20261208b" alt="" aria-hidden="true" width="42" height="42"><b>BLACK <span>PEARL</span></b></a>' +
       '<p>Épiceries de quartier ouvertes jour et nuit. Snacks US, boissons exotiques, canettes collector, arrivages chaque semaine.</p>' +
       '<div style="display:flex;gap:8px;margin-top:12px"><a class="btn btn--gold" href="' + TT + '" target="_blank" rel="noopener">TikTok</a><a class="btn" href="' + IG + '" target="_blank" rel="noopener">Instagram</a></div></div>' +
       '<div><h4>Villetaneuse</h4><ul><li>8 rue Maurice Paillard</li><li>93430 Villetaneuse</li><li><a href="' + TEL_URL + '">' + TEL + '</a></li><li>24h/24 · 7j/7</li></ul></div>' +
@@ -270,18 +270,25 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 }
 
-// Compteur de visites maison : sans cookie, sans IP, seulement en ligne (pas en local, pas la page stats)
+// Compteur de visites (GoatCounter) : sans cookie, seulement en ligne, pas les pages privées
 (function () {
-  if (!/blackpearlepicerie\.com$/.test(location.hostname) || /stats\.html$/.test(location.pathname)) return;
+  if (!/(^|\.)blackpearlepicerie\.com$/.test(location.hostname) || /^\/(stats|youry)/.test(location.pathname) || navigator.webdriver) return;
   // Les appareils de l'équipe (ceux qui ont ouvert la page de suivi) ne sont pas comptés
   try { if (localStorage.getItem('bp-moi')) return; } catch (e) {}
-  var nouvelle = 1;
-  try { nouvelle = sessionStorage.getItem('bp-vu') ? 0 : 1; sessionStorage.setItem('bp-vu', '1'); } catch (e) {}
-  var data = JSON.stringify({ p: location.pathname, v: nouvelle });
-  try {
-    if (!(navigator.sendBeacon && navigator.sendBeacon('/.netlify/functions/vue', new Blob([data], { type: 'text/plain' }))))
-      fetch('/.netlify/functions/vue', { method: 'POST', body: data, keepalive: true }).catch(function () {});
-  } catch (e) {}
+  function compter() {
+    var page = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '') || '/';
+    var venu = document.referrer.indexOf(location.origin) === 0 ? '' : document.referrer;
+    var q = /[?&]utm_/.test(location.search) ? location.search : '';
+    new Image().src = 'https://blackpearlepicerie.goatcounter.com/count?p=' + encodeURIComponent(page) + '&t=' + encodeURIComponent(document.title) +
+      '&r=' + encodeURIComponent(venu) + '&q=' + encodeURIComponent(q) + '&s=' + [screen.width, screen.height, window.devicePixelRatio || 1].join(',') +
+      '&rnd=' + Math.random().toString(36).slice(2, 8);
+  }
+  // Page préparée à l'avance par le navigateur : on attend qu'elle soit vraiment vue
+  if (document.visibilityState === 'visible') compter();
+  else document.addEventListener('visibilitychange', function vu() {
+    if (document.visibilityState !== 'visible') return;
+    document.removeEventListener('visibilitychange', vu); compter();
+  });
 })();
 
 // Cartes Google : chargées seulement quand on touche (RGPD)

@@ -1,5 +1,5 @@
 // Black Pearl : site installable + consultable hors connexion (pages déjà vues)
-var V = 'bp-20261208a';
+var V = 'bp-20261208b';
 var BASE = ['index.html', 'catalogue.html', 'villetaneuse.html', 'pierrefitte.html', 'arrivage.html', 'infos.html',
   'assets/bp.css?v=20261125u', 'assets/neon.css?v=20261125u', 'assets/bp.js?v=20261125u', 'assets/catalogue.js?v=20261125u', 'assets/icons/icon-192.png'];
 self.addEventListener('install', function (e) {
