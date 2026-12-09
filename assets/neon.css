@@ -201,7 +201,7 @@ main,.foot{position:relative;z-index:1}
 .pav-medal{position:relative;width:min(78vw,380px);aspect-ratio:1}
 .pav-medal img{position:absolute;inset:7%;width:86%;height:86%;object-fit:cover;object-position:center 30%;border-radius:50%;border:4px solid #0b0816;box-shadow:0 0 0 3px var(--gold),0 0 40px rgba(255,211,77,.45)}
 .pav-ring{position:absolute;inset:0;border-radius:50%;border:3px dashed rgba(0,229,255,.85);box-shadow:0 0 18px rgba(0,229,255,.6),inset 0 0 18px rgba(255,61,166,.5);animation:pavspin 30s linear infinite}
-.pav-coin{position:absolute;width:86px;height:86px;border-radius:50%;right:-6px;bottom:2%;transform:rotate(12deg);filter:drop-shadow(0 0 12px rgba(255,211,77,.6));animation:coinfloat 5s ease-in-out infinite}
+.pav-medal .pav-coin{position:absolute;inset:auto;width:86px;height:86px;border-radius:50%;border:0;box-shadow:none;object-fit:contain;right:-6px;bottom:2%;transform:rotate(12deg);filter:drop-shadow(0 0 12px rgba(255,211,77,.6));animation:coinfloat 5s ease-in-out infinite}
 .pav-txt{display:grid;gap:14px;justify-items:inherit}
 .pav-txt .mono{color:var(--gold);letter-spacing:.2em}
 .pav-title{margin:0;font-size:clamp(56px,11vw,128px);line-height:.88;color:#FFE3F2;text-shadow:0 0 4px #fff,0 0 14px #ff3da6,0 0 34px #ff3da6,0 0 70px rgba(255,61,166,.6);animation:neonflick 7s infinite}
