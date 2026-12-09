@@ -3,7 +3,7 @@
 // Les photos sont dans images/produits/. Un produit sans photo affiche son nom sur fond de couleur.
 window.BP_CATALOGUE = [
   {
-    id: 'snacks', tendances: ['doritos-nacho.webp', 'samyang-carbonara.webp', 'pringles-hot-spicy.webp', 'candy-pop.webp'], nom: "Snacks", slogan: "Y'a de tout !", accroche: "Chips · Takis · Pringles · Ramen", couleur: 'gold',
+    id: 'snacks', tendances: ['doritos-nacho.webp', 'samyang-carbonara.webp', 'pringles-everything-bagel.webp', 'candy-pop.webp'], nom: "Snacks", slogan: "Y'a de tout !", accroche: "Chips · Takis · Pringles · Ramen", couleur: 'gold',
     video: "videos/rayon-snacks", couverture: 'chips-bowl.webp',
     produits: [
       {"nom": "Sour Chip Challenge", "detail": "Le chips le plus acide · tu tiens ?", "img": "bp-sour-chip.webp"},
@@ -14,7 +14,7 @@ window.BP_CATALOGUE = [
       {"nom": "Nissin", "detail": "Cup Noodles", "img": "off-nissin-cup-noodles.webp"},
       {"nom": "Jack Link's", "detail": "Beef Jerky Original", "img": "off-jack-links-original.webp"},
       {"nom": "Bret's", "detail": "", "img": "brets-poulet-braise.webp"},
-      {"nom": "Pringles", "detail": "", "img": "pringles-hot-spicy.webp"},
+      {"nom": "Pringles", "detail": "Original", "img": "pringles-hot-spicy.webp"},
       {"nom": "Bifi", "detail": "", "img": "bifi-salami.webp"}, 
       {"nom": "Lay's", "detail": "", "img": "lays-classic.webp"},
       {"nom": "Samyang", "detail": "Buldak Carbonara", "img": "samyang-carbonara.webp"}, 

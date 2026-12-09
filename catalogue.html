@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-AxSlaL3x87WnNClH0EMHjoV0mm9F7sHiRxK7cU3mRmw=' 'sha256-K7h8YeXgLoP7i7N0yfILfWkUaurSgnC2y28ipcxxz14=' 'sha256-OoVTGNGV+cJQeS05eTMluJnh2O5drxe14Qp3VmiXgds=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-waJfIdAcjkBuEC0C5q8aCdedO5LgQZwIJruzXzpZAY0='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://blackpearlepicerie.goatcounter.com/count; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
+<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2QUkoV7CVactNSP4xATlOhzLgMdMeHh8sqjiQZGxvEQ=' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-TaNpTaB9g/JU9hhEwe/v2Mdr31WY7+871hs0k8mB8JY=' 'sha256-VZ6UjA5IzpeeFDZi9x6+bSWQCkKJydWmkrMZibOPrxM=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-pXeNRAa60wxAx8E6AAn56sunp5NLqaP5AgpHo8TqMuw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://blackpearlepicerie.goatcounter.com/count; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Takis, Buldak, Fanta du Japon… le rayon Black Pearl</title>
 <meta name="description" content="Takis, Buldak, Pringles introuvables, Fanta myrtille, canettes Dragon Ball : tout ce qu&#x27;on a en rayon à Villetaneuse, dispo à n&#x27;importe quelle heure.">
@@ -32,9 +32,9 @@
 <!-- /bp:tete -->
 <link rel="preload" href="assets/fonts/bagel-latin-1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bricolage-latin-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css?v=20261208b">
-<link rel="stylesheet" href="assets/bp.css?v=20261208b">
-<link rel="stylesheet" href="assets/neon.css?v=20261208b">
+<link rel="stylesheet" href="assets/fonts.css?v=20261209a">
+<link rel="stylesheet" href="assets/bp.css?v=20261209a">
+<link rel="stylesheet" href="assets/neon.css?v=20261209a">
 </head>
 <body data-page="catalogue" data-bg="vagues">
 <div id="bp-top"></div>
@@ -89,8 +89,8 @@
 </main>
 
 <div id="bp-foot"></div>
-<script src="assets/bp.js?v=20261208b"></script>
-<script src="assets/catalogue.js?v=20261208b"></script>
+<script src="assets/bp.js?v=20261209a"></script>
+<script src="assets/catalogue.js?v=20261209a"></script>
 <script>
 (function () {
   var C = window.BP_CATALOGUE;
@@ -109,7 +109,7 @@
     // Pas de vidéo pour ce rayon : mosaïque de produits en autocollants
     var pics = r.produits.filter(function (p) { return p.img; }).slice(0, 6);
     return '<div class="mosaic mosaic--' + r.couleur + '">' + pics.map(function (p, i) {
-      return '<span style="--i:' + i + '"><img src="images/produits/' + esc(p.img) + '?v=20261208b" alt=""></span>';
+      return '<span style="--i:' + i + '"><img src="images/produits/' + esc(p.img) + '?v=20261209a" alt=""></span>';
     }).join('') + '</div>';
   }
 
@@ -136,7 +136,7 @@
     return '<article class="card prod" tabindex="0" role="button" data-i="' + x.i + '" aria-label="' + esc(p.nom + ' ' + p.detail) + ', voir en grand">' +
       '<div class="top-img">' +
       (b.length ? '<span class="badges-p">' + b.map(function (k) { return '<i class="bdg bdg--' + k[0] + '">' + k[1] + '</i>'; }).join('') + '</span>' : '') +
-      (p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261208b" alt="" loading="lazy">' : '<span>' + esc(p.nom) + '</span>') +
+      (p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261209a" alt="" loading="lazy">' : '<span>' + esc(p.nom) + '</span>') +
       '</div><div class="body"><b>' + name + '</b>' + (showRayon ? '<span class="rayon-tag">' + esc(x.r.nom) + '</span>' : '') + '</div></article>';
   }
 
@@ -169,7 +169,7 @@
   document.body.appendChild(dlg);
   function openZoom(x) {
     var p = x.p, b = badges(p);
-    dlg.querySelector('.zoom-img').innerHTML = p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261208b" alt="' + esc(p.nom + ' ' + p.detail) + '">' : '';
+    dlg.querySelector('.zoom-img').innerHTML = p.img ? '<img src="images/produits/' + esc(p.img) + '?v=20261209a" alt="' + esc(p.nom + ' ' + p.detail) + '">' : '';
     dlg.querySelector('.zoom-txt').innerHTML =
       '<span class="mono">Rayon ' + esc(x.r.nom) + '</span><h2>' + esc(p.nom) + '</h2>' + (p.detail ? '<p class="v">' + esc(p.detail) + '</p>' : '') +
       (b.length ? '<div class="badges-p static">' + b.map(function (k) { return '<i class="bdg bdg--' + k[0] + '">' + k[1] + '</i>'; }).join('') + '</div>' : '') +
@@ -202,7 +202,7 @@
     $('r-slogan').textContent = r.slogan;
     $('r-accroche').innerHTML = r.accroche.split(' · ').map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
     var pk = (r.tendances && r.tendances.length ? r.tendances : r.produits.filter(function (p) { return p.img; }).map(function (p) { return p.img; })).slice(0, 3);
-    $('r-packs').innerHTML = pk.map(function (img, k) { return '<img src="images/produits/' + esc(img) + '?v=20261208b" alt="" style="--k:' + k + '">'; }).join('');
+    $('r-packs').innerHTML = pk.map(function (img, k) { return '<img src="images/produits/' + esc(img) + '?v=20261209a" alt="" style="--k:' + k + '">'; }).join('');
     var v = $('r-video');
     v.className = 'vid phead-vid'; delete v.dataset.watched;
     v.innerHTML = media(r);

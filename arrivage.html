@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-AxSlaL3x87WnNClH0EMHjoV0mm9F7sHiRxK7cU3mRmw=' 'sha256-K7h8YeXgLoP7i7N0yfILfWkUaurSgnC2y28ipcxxz14=' 'sha256-OoVTGNGV+cJQeS05eTMluJnh2O5drxe14Qp3VmiXgds=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-waJfIdAcjkBuEC0C5q8aCdedO5LgQZwIJruzXzpZAY0='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://blackpearlepicerie.goatcounter.com/count; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
+<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2QUkoV7CVactNSP4xATlOhzLgMdMeHh8sqjiQZGxvEQ=' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-TaNpTaB9g/JU9hhEwe/v2Mdr31WY7+871hs0k8mB8JY=' 'sha256-VZ6UjA5IzpeeFDZi9x6+bSWQCkKJydWmkrMZibOPrxM=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-pXeNRAa60wxAx8E6AAn56sunp5NLqaP5AgpHo8TqMuw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://blackpearlepicerie.goatcounter.com/count; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nouveautés de la semaine · Black Pearl Villetaneuse</title>
 <meta name="description" content="Ce qui vient d&#x27;arriver en boutique : canettes collector, Fanta du Japon, ramen coréens, snacks US. Stock limité, passe avant les autres.">
@@ -32,9 +32,9 @@
 <!-- /bp:tete -->
 <link rel="preload" href="assets/fonts/bagel-latin-1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bricolage-latin-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css?v=20261208b">
-<link rel="stylesheet" href="assets/bp.css?v=20261208b">
-<link rel="stylesheet" href="assets/neon.css?v=20261208b">
+<link rel="stylesheet" href="assets/fonts.css?v=20261209a">
+<link rel="stylesheet" href="assets/bp.css?v=20261209a">
+<link rel="stylesheet" href="assets/neon.css?v=20261209a">
 <style>
 .lots{grid-template-columns:1fr}
 .lot-h{padding:12px 16px;border-bottom:var(--bw) solid var(--ink);display:flex;flex-direction:column;gap:2px}
@@ -79,7 +79,7 @@
   <section class="sec vitrine-sec" aria-label="La vitrine de l'arrivage">
     <div class="wrap">
       <div class="sec-head"><span class="mono">Sur le pont · ça tourne</span><h2>La vitrine du butin</h2></div>
-      <div class="vitrine" id="vitrine" data-v="?v=20261208b"></div>
+      <div class="vitrine" id="vitrine" data-v="?v=20261209a"></div>
     </div>
   </section>
 
@@ -93,9 +93,9 @@
 </main>
 
 <div id="bp-foot"></div>
-<script src="assets/bp.js?v=20261208b"></script>
-<script src="assets/vitrine-produits.js?v=20261208b"></script>
-<script src="assets/vitrine.js?v=20261208b"></script>
+<script src="assets/bp.js?v=20261209a"></script>
+<script src="assets/vitrine-produits.js?v=20261209a"></script>
+<script src="assets/vitrine.js?v=20261209a"></script>
 <script>
 // L'arrivage de la semaine : modifie cette liste à chaque nouvel arrivage.
 var ARRIVAGE = [
@@ -130,7 +130,7 @@ var RAYON = [
   ['pringles-everything-bagel', 'Pringles Everything Bagel', 'USA']
 ];
 document.getElementById('frigos').innerHTML = RAYON.map(function (p) {
-  return '<figure' + (p[3] ? ' class="' + esc(p[3]) + '"' : '') + '><img src="images/rayon/' + esc(p[0]) + '.webp?v=20261208b" alt="' + esc(p[1]) + ' en rayon chez Black Pearl" loading="lazy" decoding="async">' +
+  return '<figure' + (p[3] ? ' class="' + esc(p[3]) + '"' : '') + '><img src="images/rayon/' + esc(p[0]) + '.webp?v=20261209a" alt="' + esc(p[1]) + ' en rayon chez Black Pearl" loading="lazy" decoding="async">' +
     '<figcaption><b>' + esc(p[1]) + '</b><span>' + esc(p[2]) + '</span></figcaption></figure>';
 }).join('');
 if (window.BP_reveal) window.BP_reveal(document.getElementById('frigos'));

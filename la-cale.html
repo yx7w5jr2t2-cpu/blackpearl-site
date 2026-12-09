@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-AxSlaL3x87WnNClH0EMHjoV0mm9F7sHiRxK7cU3mRmw=' 'sha256-K7h8YeXgLoP7i7N0yfILfWkUaurSgnC2y28ipcxxz14=' 'sha256-OoVTGNGV+cJQeS05eTMluJnh2O5drxe14Qp3VmiXgds=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-waJfIdAcjkBuEC0C5q8aCdedO5LgQZwIJruzXzpZAY0='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://blackpearlepicerie.goatcounter.com/count; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
+<!-- bp:secu --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2QUkoV7CVactNSP4xATlOhzLgMdMeHh8sqjiQZGxvEQ=' 'sha256-5P80XPnNuzpBa6EjnM09Mvs8g2B0hhFnA19otRey9L4=' 'sha256-TaNpTaB9g/JU9hhEwe/v2Mdr31WY7+871hs0k8mB8JY=' 'sha256-VZ6UjA5IzpeeFDZi9x6+bSWQCkKJydWmkrMZibOPrxM=' 'sha256-i/ALINeZuMjyijj7nYSSeZLsbf+Jj+sHeDIuRDCiE30=' 'sha256-pXeNRAa60wxAx8E6AAn56sunp5NLqaP5AgpHo8TqMuw='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://blackpearlepicerie.goatcounter.com/count; media-src 'self'; connect-src 'self'; frame-src https://www.instagram.com https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><!-- /bp:secu -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>La Cale · 18+ · Black Pearl Épiceries</title>
 <meta name="robots" content="noindex">
@@ -17,9 +17,9 @@
 <!-- /bp:tete -->
 <link rel="preload" href="assets/fonts/bagel-latin-1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bricolage-latin-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts.css?v=20261208b">
-<link rel="stylesheet" href="assets/bp.css?v=20261208b">
-<link rel="stylesheet" href="assets/neon.css?v=20261208b">
+<link rel="stylesheet" href="assets/fonts.css?v=20261209a">
+<link rel="stylesheet" href="assets/bp.css?v=20261209a">
+<link rel="stylesheet" href="assets/neon.css?v=20261209a">
 </head>
 <body data-page="catalogue" data-bg="planches">
 <div id="bp-top"></div>
@@ -27,7 +27,7 @@
 <main>
   <section class="gate" id="gate">
     <div class="box">
-      <img src="assets/icons/logo-coin.webp?v=20261208b" width="76" height="76" style="margin:0 auto;display:block" alt="" aria-hidden="true">
+      <img src="assets/icons/logo-coin.webp?v=20261209a" width="76" height="76" style="margin:0 auto;display:block" alt="" aria-hidden="true">
       <span class="mono">La Cale · réservé aux majeurs</span>
       <h1>As-tu 18 ans ou plus ?</h1>
       <p>La vente d'alcool est interdite aux mineurs. Une pièce d'identité peut t'être demandée en boutique.</p>
@@ -71,8 +71,8 @@
 </main>
 
 <div id="bp-foot"></div>
-<script src="assets/bp.js?v=20261208b"></script>
-<script src="assets/catalogue.js?v=20261208b"></script>
+<script src="assets/bp.js?v=20261209a"></script>
+<script src="assets/catalogue.js?v=20261209a"></script>
 <script>
 (function () {
   var cale = (window.BP_CATALOGUE || []).filter(function (r) { return r.id === 'cale'; })[0];
@@ -89,7 +89,7 @@
   }
   var prods = cale.produits.slice().sort(function (a, b) { return (b.best ? 1 : 0) - (a.best ? 1 : 0); });
   g.innerHTML = prods.map(function (p) {
-    return '<article class="card prod"><div class="top-img">' + (p.best ? '<span class="badges-p"><i class="bdg bdg--best">Best-seller</i></span>' : '') + '<img src="images/produits/' + esc(p.img) + '?v=20261208b" alt="' + esc(p.nom + ' ' + p.detail) + '" loading="lazy"></div>' +
+    return '<article class="card prod"><div class="top-img">' + (p.best ? '<span class="badges-p"><i class="bdg bdg--best">Best-seller</i></span>' : '') + '<img src="images/produits/' + esc(p.img) + '?v=20261209a" alt="' + esc(p.nom + ' ' + p.detail) + '" loading="lazy"></div>' +
       '<div class="body"><b>' + esc(p.nom) + (p.detail ? ' <span class="v">' + esc(p.detail) + '</span>' : '') + '</b></div></article>';
   }).join('');
   if (window.BP_reveal) window.BP_reveal(g.parentNode);
