@@ -1,5 +1,5 @@
 
-@font-face{font-family:T;src:url(fonts/titre.woff2?v=20261229uu);font-display:swap}@font-face{font-family:B;font-weight:200 800;src:url(fonts/texte.woff2?v=20261229uu);font-display:swap}
+@font-face{font-family:T;src:url(fonts/titre.woff2?v=20261229xx);font-display:swap}@font-face{font-family:B;font-weight:200 800;src:url(fonts/texte.woff2?v=20261229xx);font-display:swap}
 :root{--p:var(--c);--i:var(--n);--n:#0a0909;--c:#ecdcb4;--r:#b3292b;--ja:#f7c62f;--bl:#2557d6;--ro:#f59ab8;--ve:#2fa35b;--or:#f4702a;--ci:#7cc8ee;--m:20px;--he:60px;--d:cubic-bezier(.3,.8,.2,1)}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html{background:var(--n);scroll-behavior:smooth;scroll-padding-top:var(--he)}body{font:600 17px/1.4 B,sans-serif;color:var(--c);overflow-x:clip}h1,h2,h3{font:400 1em/.9 T;letter-spacing:-.04em}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}img,svg{display:block}button,input{font:inherit;color:inherit;background:none;border:0;padding:0}button{cursor:pointer}:focus-visible{outline:3px solid #fff;outline-offset:-5px;border-radius:6px}
 .bt{display:flex;gap:10px}.bt a{font:400 20px/56px T;letter-spacing:-.02em;padding:0 30px;border-radius:28px;background:var(--c);color:var(--n);text-decoration:none;text-align:center;white-space:nowrap;transition:background .2s,color .2s}.bt a:hover{background:var(--ja);color:var(--n)}.bt .b2{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}
@@ -241,18 +241,10 @@ footer{padding:34px var(--m) 38px;display:grid;gap:28px}.fo p{font-size:15px;lin
 @media(min-width:800px){footer{grid-template-columns:7fr 5fr;gap:5vw;align-items:end;padding:clamp(44px,4vw,76px) var(--m)}.bls{border-top:0;padding:0;text-align:right}.bls b{font-size:clamp(28px,2.4vw,46px)}}
 @media(min-width:800px){.ray.tt .red{justify-self:start;align-self:flex-start;padding:0 26px;margin-top:34px}}
 
-/* sachets sur leurs broches, panneau perfore noir comme en boutique */
-.bro{position:absolute;inset:0;display:grid;grid-template:repeat(2,1fr)/repeat(3,1fr);background:radial-gradient(120% 90% at 50% 0,rgba(255,236,200,.20),transparent 62%),linear-gradient(#3a3430,#1d1917)}
-.sch{position:relative;display:grid;place-items:start center;padding:0;background:none;cursor:pointer;--l:min(86%,calc(var(--hs)*var(--r)))}.bro{--hs:clamp(146px,20.4vw,398px)}
-.sch>*{grid-area:1/1}.sch img{height:var(--hs);width:auto;max-width:100%;object-fit:contain;object-position:50% 0;display:block}
-.bro{--mt:clamp(26px,2.5vw,48px)}
-.sch .av,.sch .om{margin-top:var(--mt);transform-origin:50% var(--t,3.7%);will-change:transform}.sch .av{position:relative;backface-visibility:hidden}
-.sch .om{translate:4% 4%;filter:brightness(0) blur(9px);opacity:.6}
-/* le crochet : celui de la boutique, detoure dans la photo du mur de bonbons. ses deux bouts entrent dans la fente du sachet */
-.sch s{position:absolute;left:50%;top:var(--t,3.7%);width:calc(var(--hs)*.166);height:calc(var(--hs)*.018);translate:-50% -30%;opacity:.8;filter:blur(.5px);background:radial-gradient(50% 50%,#0b0908 40%,transparent) 0 0/calc(var(--hs)*.030) 100% no-repeat,radial-gradient(50% 50%,#0b0908 40%,transparent) 100% 0/calc(var(--hs)*.030) 100% no-repeat}
-.sch i{z-index:2;position:relative;width:calc(var(--hs)*.16);height:calc(var(--hs)*.0887);margin-top:calc(var(--mt) + var(--hs)*var(--tt,.037) - var(--hs)*.083);background:url(img/crochet.webp?v=@V@) 0 0/100% 100% no-repeat;filter:brightness(.93) drop-shadow(0 calc(var(--hs)*.006) calc(var(--hs)*.006) rgba(0,0,0,.45))}
-/* ces deux-la ont deja leur vraie fente sur la photo : le crochet se cale dessus */
-.sch[data-b=fini-jelly-cola]{--t:8.2%;--tt:.082}.sch[data-b=fini-fraise]{--t:5.9%;--tt:.059;--dx:.035}.sch[data-b=fini-jelly-cola] s,.sch[data-b=fini-fraise] s{display:none}.sch i{left:calc(var(--hs)*var(--dx,0))}
+/* bonbons : a plat sur la couleur du rayon, en grand, tout le rang glisse d'un seul bloc */
+.bro{position:absolute;inset:0;overflow:hidden;background:var(--f)}.fil{display:flex;align-items:center;width:max-content;height:100%;animation:fil 44s linear infinite paused}.fil.roule{animation-play-state:running}@keyframes fil{to{transform:translateX(-50%)}}
+.sch{flex:none;height:76%;aspect-ratio:var(--r);margin-right:clamp(26px,3vw,60px);padding:0;background:none;cursor:pointer}.sch img{display:block;width:100%;height:100%;object-fit:contain}
+@media(hover:hover){.bro:hover .fil{animation-play-state:paused}}@media(prefers-reduced-motion:reduce){.bro{overflow-x:auto}.fil{animation:none}}
 .sch:focus-visible{outline:3px solid #f7c62f;outline-offset:-6px}
 .pan .tx{position:relative}.pan .tx .pz{top:clamp(18px,1.8vw,36px);right:var(--m);bottom:auto}
 /* la fin d'un rayon ouvert : on va en boutique */
@@ -271,3 +263,19 @@ footer{padding:34px var(--m) 38px;display:grid;gap:28px}.fo p{font-size:15px;lin
 /* jamais un produit seul colle a gauche */
 @media(max-width:559px){.plat .pks>.pk:last-child:nth-child(3n+1),.arb .pks>.pk:last-child:nth-child(3n+1),.cale section:not(.bz) .pks>.pk:last-child:nth-child(3n+1){grid-column:2}}
 @media(min-width:900px){.arb .pks:has(>:nth-child(8):last-child){grid-template-columns:repeat(8,minmax(0,1fr))}}
+
+/* Cedric, 28/12/2026 : pas de bouton pause visible (videos et scenes) ; les reglages "moins d animations" du telephone restent respectes */
+.pz{display:none!important}
+
+/* horloge : plus grande, segments pleins, lueur douce */
+.led{height:44px;margin-block:-9px;overflow:visible;flex:none}.led path{fill:#1c0b0a;transition:fill .35s}.led path.a{fill:#ff3b2b}.led path.a{filter:drop-shadow(0 0 5px rgba(255,59,43,.4))}
+@media(min-width:800px){.led{height:clamp(48px,4.5vw,92px);margin-block:0}}
+
+/* la carte au tresor */
+#carte svg :is(.ra,.rb,.rc,.rd){stroke:#a98a58}#carte .ra{stroke-width:11}#carte .rb{stroke-width:7}#carte .rc{stroke-width:5}#carte .rd{stroke-width:2.6}
+#carte svg .ch0{stroke-width:30}#carte svg .ch{stroke:#fff;stroke-width:26}#carte svg .tir{fill:none;stroke:var(--r);stroke-width:12;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:25 23}
+#carte svg .x path{fill:var(--r);stroke:none}
+.rose circle{fill:none;stroke:var(--n);stroke-width:2}.rose .p{fill:var(--c);stroke:var(--n);stroke-width:3;stroke-linejoin:round}.rose .q{fill:var(--n);stroke:none}.rose text{font:400 30px T;fill:var(--n)}
+.nom text{font:400 66px T;letter-spacing:-2.6px;fill:var(--n)}.nom .h{font:700 31px B;letter-spacing:-.2px}.nom.hal text{stroke:var(--c);stroke-width:18;stroke-linejoin:round;fill:var(--c)}
+
+footer .fo{font-size:14px}footer .fo a{color:inherit;opacity:.62;font-weight:500;text-decoration:none;display:inline-block;padding:12px 0}footer .fo a:hover{opacity:1;text-decoration:underline}
